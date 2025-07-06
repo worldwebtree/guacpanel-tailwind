@@ -4,9 +4,7 @@
 /storage/*.key
 /storage/pail
 
-.env
 .env.backup
-.env.production
 .phpunit.cache
 .phpunit.result.cache
 Homestead.json
@@ -18,7 +16,6 @@ yarn-error.log
 /public/build
 /.fleet
 /.idea
-/.vscode
 
 # Typesense binaries
 typesense-server
@@ -28,3 +25,4 @@ typesense-server-*.tar.gz.*
 typesense-server.md5.txt
 typesense/data/
 data/
+config.bat
